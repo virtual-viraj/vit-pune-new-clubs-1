@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIT Pune Clubs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <h1>VIT Pune Clubs</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#technical">Technical</a></li>
+                <li><a href="#cultural">Cultural</a></li>
+                <li><a href="#sports">Sports</a></li>
+                <li><a href="#social">Social</a></li>
+            </ul>
+        </nav>
+
+        <button id="darkModeBtn">🌙 Dark Mode</button>
+    </header>
+
+    <!-- ================= SEARCH ================= -->
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search clubs...">
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <video autoplay muted loop id="bgVideo">
+            <source src="background.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+        <div class="hero-content">
+            <h2>Explore • Learn • Lead</h2>
+            <p>Discover all student clubs at Vishwakarma Institute of Technology, Pune</p>
+        </div>
+    </section>
+
+    <!-- ================= TECHNICAL CLUBS ================= -->
+    <section id="technical" class="club-section">
+        <h2>Technical Clubs</h2>
+        <div class="club-container">
+
+            <div class="club-card">
+                <h3><a href="robotics.html">Robotics Club</a></h3>
+                <p>Design, build, and program robots for competitions and projects.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+            <div class="club-card">
+                <h3><a href="codechef.html">CodeChef VIT</a></h3>
+                <p>Improve problem-solving and competitive programming skills.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+            <div class="club-card">
+                <h3><a href="ai-ml.html">AI & ML Club</a></h3>
+                <p>Learn artificial intelligence, machine learning, and data science.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= CULTURAL CLUBS ================= -->
+    <section id="cultural" class="club-section">
+        <h2>Cultural Clubs</h2>
+        <div class="club-container">
+
+            <div class="club-card">
+                <h3><a href="drama.html">Drama Club</a></h3>
+                <p>Theatre, acting workshops, and stage performances.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+            <div class="club-card">
+                <h3><a href="music.html">Music Club</a></h3>
+                <p>Singing, instrumental music, and band performances.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+            <div class="club-card">
+                <h3><a href="dance.html">Dance Crew</a></h3>
+                <p>Hip-hop, contemporary, classical, and freestyle dance.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SPORTS CLUBS ================= -->
+    <section id="sports" class="club-section">
+        <h2>Sports Clubs</h2>
+        <div class="club-container">
+
+            <div class="club-card">
+                <h3><a href="cricket.html">Cricket Club</a></h3>
+                <p>Practice sessions and inter-college tournaments.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+            <div class="club-card">
+                <h3><a href="football.html">Football Club</a></h3>
+                <p>Training programs and competitive matches.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+            <div class="club-card">
+                <h3><a href="athletics.html">Athletics Club</a></h3>
+                <p>Track, field, fitness, and endurance training.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= SOCIAL CLUBS ================= -->
+    <section id="social" class="club-section">
+        <h2>Social Clubs</h2>
+        <div class="club-container">
+
+            <div class="club-card">
+                <h3><a href="nss.html">NSS</a></h3>
+                <p>Community service and social awareness programs.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+            <div class="club-card">
+                <h3><a href="rotaract.html">Rotaract Club</a></h3>
+                <p>Leadership development and social responsibility.</p>
+                <button class="join-btn">Join Club</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= JOIN CLUB MODAL ================= -->
+    <div id="joinModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+            <h2>Join Club</h2>
+
+            <form id="joinForm">
+                <input type="text" id="name" placeholder="Your Name">
+                <input type="email" id="email" placeholder="Your Email">
+                <button type="submit">Submit</button>
+            </form>
+
+            <p id="formMsg"></p>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>© 2025 VIT Pune Clubs | Designed by Viraj</p>
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,332 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= BASE ================= */
+body {
+    background: linear-gradient(180deg, #eaf0f8, #eef2f7);
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: linear-gradient(120deg, #020617, #0f172a, #1e3a8a);
+    color: #e5e7eb;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+header h1 {
+    font-size: 34px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    margin-top: 14px;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 16px;
+}
+
+nav ul li a {
+    color: #c7d2fe;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover::after {
+    width: 100%;
+}
+
+#darkModeBtn {
+    margin-top: 16px;
+    padding: 8px 18px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+    color: #020617;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* ================= SEARCH ================= */
+.search-box {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.search-box input {
+    width: 320px;
+    padding: 13px 18px;
+    border-radius: 30px;
+    border: none;
+    background: white;
+    box-shadow: 0 6px 18px rgba(2, 6, 23, 0.1);
+    outline: none;
+}
+
+/* ================= HERO VIDEO ================= */
+.hero {
+    position: relative;
+    padding: 100px 20px;
+    text-align: center;
+    overflow: hidden;
+    color: #e5e7eb;
+}
+
+.hero video#bgVideo {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    filter: brightness(0.5);
+    /* dims video for readability */
+}
+
+.hero .hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(56, 189, 248, 0.12), transparent);
+}
+
+.hero h2 {
+    font-size: 44px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* ================= SECTIONS ================= */
+.club-section {
+    padding: 70px 20px;
+    text-align: center;
+    background: linear-gradient(180deg, #f8fafc, #eef2f7);
+}
+
+.club-section:nth-child(even) {
+    background: linear-gradient(180deg, #eef2f7, #eaf0f8);
+}
+
+.club-section h2 {
+    font-size: 34px;
+    margin-bottom: 40px;
+    color: #020617;
+}
+
+/* ================= CLUB CARDS ================= */
+.club-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.club-card {
+    width: 300px;
+    padding: 26px;
+    border-radius: 20px;
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(135deg, #2563eb, #38bdf8) border-box;
+    border: 2px solid transparent;
+    box-shadow: 0 10px 28px rgba(2, 6, 23, 0.15);
+    transition: 0.4s;
+}
+
+.club-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(2, 6, 23, 0.25);
+}
+
+.club-card h3 a {
+    text-decoration: none;
+    color: #1e40af;
+    font-size: 21px;
+}
+
+.club-card p {
+    margin: 14px 0 20px;
+    font-size: 15px;
+}
+
+/* ================= JOIN BUTTON ================= */
+.join-btn {
+    padding: 11px 20px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(90deg, #2563eb, #38bdf8);
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    filter: brightness(1.1);
+}
+
+/* ================= MODAL ================= */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.75);
+    backdrop-filter: blur(6px);
+}
+
+.modal-content {
+    background: linear-gradient(180deg, #ffffff, #f8fafc);
+    padding: 28px;
+    width: 340px;
+    margin: 140px auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(2, 6, 23, 0.3);
+    text-align: center;
+}
+
+.modal-content input {
+    width: 90%;
+    padding: 11px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border: 1px solid #cbd5f5;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: linear-gradient(120deg, #020617, #0f172a);
+    color: #c7d2fe;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* ================= CLUB DETAIL PAGE ================= */
+.club-detail {
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 50px;
+    border-radius: 24px;
+    background:
+        linear-gradient(white, white) padding-box,
+        linear-gradient(135deg, #2563eb, #38bdf8) border-box;
+    border: 3px solid transparent;
+    box-shadow: 0 25px 60px rgba(2, 6, 23, 0.18);
+    position: relative;
+}
+
+.club-detail::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.15), transparent);
+    z-index: -1;
+}
+
+.club-detail h2 {
+    font-size: 40px;
+    color: #020617;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.club-detail p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #334155;
+    margin-bottom: 18px;
+}
+
+.club-detail ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.club-detail ul li {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.club-highlight {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #eef2ff, #f8fafc);
+    border-left: 6px solid #2563eb;
+}
+
+/* ================= DARK MODE ================= */
+.dark {
+    background: #020617;
+    color: #e5e7eb;
+}
+
+.dark header,
+.dark footer {
+    background: linear-gradient(120deg, #020617, #020617);
+}
+
+.dark .club-section {
+    background: #020617;
+}
+
+.dark .club-card {
+    background:
+        linear-gradient(#020617, #020617) padding-box,
+        linear-gradient(135deg, #38bdf8, #2563eb) border-box;
+}
+
+.dark .club-detail {
+    background:
+        linear-gradient(#020617, #020617) padding-box,
+        linear-gradient(135deg, #38bdf8, #2563eb) border-box;
+}
+
+.dark .club-detail h2,
+.dark .club-detail p,
+.dark .club-detail ul li {
+    color: #e5e7eb;
+}
+
+.dark .club-highlight {
+    background: #020617;
+    border-left-color: #38bdf8;
+}
